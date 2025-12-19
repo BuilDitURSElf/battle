@@ -1,0 +1,72 @@
+/* زر Start Game */
+.button {
+    -fx-background-color: linear-gradient(#e67e22, #d35400);
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-padding: 10 25;
+    -fx-effect: dropshadow(gaussian, #e67e22, 20, 0.4, 0, 0);
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(#f39c12, #e67e22);
+    -fx-effect: dropshadow(gaussian, #f39c12, 30, 0.6, 0, 0);
+}
+
+.button:pressed {
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: #2c3e50;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-background-radius: 8;
+    -fx-padding: 5 10;
+    -fx-border-color: #e67e22;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+}
+
+.combo-box:hover {
+    -fx-background-color: #34495e;
+    -fx-border-color: #f39c12;
+}
+
+/* ComboBox List Popup */
+.combo-box-popup .list-view {
+    -fx-background-color: #2c3e50;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #2c3e50;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #e67e22;
+}
+
+/* Title Glow */
+.title-text {
+    -fx-font-size: 45px;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, #e67e22, 20, 0.6, 0, 0);
+}
+
+/* Player Box Frame */
+.players-box {
+    -fx-background-color: rgba(0, 0, 0, 0.5);
+    -fx-padding: 20;
+    -fx-background-radius: 15;
+    -fx-border-color: #e67e22;
+    -fx-border-width: 2;
+    -fx-border-radius: 15;
+    -fx-effect: dropshadow(gaussian, #e67e22, 20, 0.4, 0, 0);
+}
+
